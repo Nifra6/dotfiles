@@ -1,9 +1,7 @@
 git:
   parseEmoji: true
-
 gui:
   nerdFontsVersion: "3"
-
   theme:
     # Catppuccin Latte - Mauve
     activeBorderColor:
@@ -31,6 +29,5 @@ gui:
       - "#d20f39"
     defaultFgColor:
       - "#4c4f69"
-
-  authorColors:
-    "*": "#7287fd"
+    authorColors:
+      "*": "#7287fd"
