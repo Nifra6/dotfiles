@@ -19,7 +19,7 @@ local noctalia_ipc = "noctalia msg "
 hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("discord", { workspace = "1 silent" })
-	hl.exec_cmd("signal-desktop", { workspace = "1 silent" })
+	hl.exec_cmd("signal-desktop", { workspace = "2 silent" })
 	hl.exec_cmd("thunderbird", { workspace = "6 silent" })
 	hl.exec_cmd("protonmail-bridge", { workspace = "7 silent" })
 	hl.exec_cmd("udiskie --tray")
