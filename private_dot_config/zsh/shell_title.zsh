@@ -15,7 +15,7 @@ _title_preexec() {
     local short_path="${parent##*/}/$dir"
     local icon
     case $cmd[(w)1] in
-        v|vim|nvim)  icon=" " ;;
+        v|vim|nvim)  icon=" " ;;
         y|yazi)      icon="󰇥 " ;;
         py*)         icon="󰌠 " ;;
         lg|lazygit)  icon="󰊢 " ;;
